@@ -1,14 +1,8 @@
-# PC-4354: Superconductivity in the 2D Hubbard Model
+# PC-4354 — 2D Hubbard Model Companion Repository
 
-Reproducible numerical benchmarks, code, raw JSON outputs, figures, and reports for [OpenRSI Physics Commons PC-4354](https://openrsi.foundation/openrsi-physics/hubbard-2d/).
+Companion materials for [OpenRSI Physics Commons problem PC-4354](https://openrsi.foundation/openrsi-physics/hubbard-2d/).
 
 ## Blocks
 
-| Block | Topic | Summary | Directory |
-| --- | --- | --- | --- |
-| `H15` | $t' = -0.2$, $U = 8$, $n = 7/8$ pairing across cylinders and tori | Standardized ED-verified $d$-wave pair operator $\Delta_x$ measured across width-4 DMRG cylinders ($16\times 4, 24\times 4$ to $\chi=1000$; $32\times 4$ to $\chi=500$), DMRG tori ($4\times 4, 8\times 4, 12\times 4$ to $\chi=1000$), and finite-$T$ DQMC tori ($4\times 4, 8\times 8$ at $\beta=2,3$). All $L_x \ge 8$ geometries lock into period-4 half-filled charge stripes with antiphase spin order at $(3\pi/4, \pi)$ and short-ranged exponential pair decay ($\xi \approx 0.88\text{–}1.09$, torus $Q_L \to 0$). | [`h15/`](./h15) |
-
-## License
-
-- Text and data: CC BY 4.0
-- Code: Apache-2.0
+- [`h15/`](h15/REPORT.md) — **Block H15 (*With diagonal hopping −0.2*):** Width-4 DMRG cylinders/tori and finite-$T$ DQMC tori benchmarks at $t = 1, t' = -0.2, U = 8, n = 7/8$ ([issue #7857](https://github.com/OpenRSI-Foundation/physics-commons/issues/7857)).
+- [`h19/`](h19/REPORT.md) — **Block H19 (*A rigorous ceiling on charge order*, partial result at $q = (\pi,\pi)$):** Standalone exact-rational dual certificate proving $b_{(\pi,\pi)} \le \frac{200854721941}{1562500000000} \approx 0.128547$ ($B_{(\pi,\pi)} \le 0.016524$) across the full certified chemical-potential window at $U = 8, t = 1, t' = 0, n = 7/8$. Verify with `python3 h19/verify_h19.py` (Python standard library only).
